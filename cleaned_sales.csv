@@ -1,0 +1,8 @@
+Region,Sales,Profit,Quantity,Profit_Margin
+North,5000,1200.0,12,0.24
+South,8000,2400.0,15,0.3
+East,3000,450.0,5,0.15
+West,9500,2850.0,22,0.3
+North,4000,800.0,10,0.2
+South,6000,0.0,14,0.0
+West,7500,1875.0,11,0.25

@@ -1,0 +1,55 @@
+
+import pandas as pd
+import requests
+from bs4 import BeautifulSoup
+
+# Task 1 & 2: Main Index Page (This link is 100% stable and active)
+url = "http://books.toscrape.com/index.html"
+headers = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+}
+
+print("Initiating Web Scraping for Task 10...")
+response = requests.get(url, headers=headers)
+
+print(f"Server Response Object: {response}")
+
+if response.status_code == 200:
+    soup = BeautifulSoup(response.content, "html.parser")
+    products = soup.find_all("article", class_="product_pod")
+
+    scraped_data = []
+
+    for product in products:
+        name = product.h3.a["title"]
+
+        # Extract Price string
+        raw_price = product.find("p", class_="price_color").text
+        clean_price = float(raw_price.replace("£", "").replace("Â", ""))
+
+        # Map text rating to integers
+        rating_classes = product.find("p", class_="star-rating")["class"]
+        rating_word = rating_classes[1]
+        
+        rating_map = {"One": 1, "Two": 2, "Three": 3, "Four": 4, "Five": 5}
+        numeric_rating = rating_map.get(rating_word, 0)
+
+        scraped_data.append({
+            "Product_Name": name,
+            "Price_INR_Equiv": int(clean_price * 100), # Clean integer calculation
+            "Rating": numeric_rating,
+            "Product_Category": "Retail Books" # General Category tag
+        })
+
+    # Task 18: Structural Pandas Dataframe Conversion
+    df_scraped = pd.DataFrame(scraped_data)
+
+    print("\n--- Raw Scraped Data Extracted Successfully ---")
+    print(df_scraped.head())
+
+    # Task 14: Save cleanly to CSV storage
+    df_scraped.to_csv("scraped_retail_data.csv", index=False)
+    print("\n[Success] Task 14 Complete: Saved to 'scraped_retail_data.csv'")
+
+else:
+    print(f"Execution Stopped. Server Response Code: {response.status_code}")

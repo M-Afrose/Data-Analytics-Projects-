@@ -1,0 +1,13 @@
+Product,Region,Sales,Profit,Total_Revenue,Profit_Margin
+Headphones,East,150,40,190,0.26666666666666666
+Headphones,South,120,30,150,0.25
+Laptop,East,1100,250,1350,0.22727272727272727
+Laptop,North,1200,300,1500,0.25
+Laptop,West,1300,350,1650,0.2692307692307692
+Smartphone,North,850,180,1030,0.21176470588235294
+Smartphone,South,800,150,950,0.1875
+Smartphone,West,750,130,880,0.17333333333333334
+Smartwatch,North,200,50,250,0.25
+Smartwatch,West,250,75,325,0.3
+Tablet,East,400,50,450,0.125
+Tablet,South,450,60,510,0.13333333333333333

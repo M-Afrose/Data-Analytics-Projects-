@@ -1,0 +1,11 @@
+CustomerID,Gender,Tenure,MonthlyCharges,Contract,InternetService,Churn
+C001,Male,1,70.5,Month-to-month,Fiber optic,1
+C002,Female,24,80.2,One year,DSL,0
+C003,Male,5,90.1,Month-to-month,Fiber optic,1
+C004,Female,12,60.0,Two year,No,0
+C005,Male,36,75.3,One year,DSL,0
+C006,Female,2,85.6,Month-to-month,Fiber optic,1
+C007,Male,48,50.2,Two year,No,0
+C008,Female,10,95.4,Month-to-month,Fiber optic,1
+C009,Male,18,65.8,One year,DSL,0
+C010,Female,3,88.9,Month-to-month,Fiber optic,1

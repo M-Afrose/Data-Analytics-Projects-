@@ -1,0 +1,53 @@
+TransactionID,Date,Category,Amount,Status,CustomerName,PaymentMethod,Notes,Discount,Region,Transaction_Date_Time
+TXN101,2024-01-01,Electronics,1200,Paid,Arun Kumar,Credit Card,New Client,10%,North-IN,01/01/2024 10:30 AM
+TXN102,02/01/2024,Grocery,45.5,Pending,Meera Nair,Cash,,null,South-IN,02/01/2024 11:00 AM
+TXN101,2024-01-01,Electronics,1200,Paid,Arun Kumar,Credit Card,New Client,0.1,North-IN,01/01/2024 10:30 AM
+TXN103,03-01-2024,Office,null,Error,Sanjay Ram,null,check amt,5%,East-IN,03/01/2024 09:15 AM
+TXN104,2024.01.04,Electronics,800,Paid,Priya Dharshini,Credit Card,,0,West-IN,04/01/2024 02:45 PM
+TXN105,2024-01-05,Grocery ,30.2,Paid,Rahul Verma,Cash,Clean this,null,North-IN,05/01/2024 12:00 PM
+TXN106,01/06/2024,Services,"""500""",Paid,Deepa Lakshmi,Bank Transfer,,15%,South-IN,06/01/2024 03:20 PM
+TXN107,2024-01-07,null,150,Pending,Vijay Sethu,Credit Card,Missing Cat,0,West-IN,07/01/2024 08:30 AM
+TXN108,08/01/2024,Office,210,Paid,Anitha Raj,null,,2%,East-IN,08/01/2024 05:10 PM
+TXN109,2024-01-09,Electronics,-50,Error,null,Cash,Refund,null,North-IN,09/01/2024 11:45 AM
+TXN110,2024-01-10,Grocery,12.5,Paid,Karthik Raja,Credit Card,,0,South-IN,10/01/2024 10:00 AM
+TXN111,2024-01-11,Services,1000,Pending,Shalini S,Bank Transfer,,20%,West-IN,11/01/2024 04:20 PM
+TXN112,12/01/2024,Electronics,450,Paid,Vikram Prabhu,Credit Card,,5%,North-IN,12/01/2024 09:00 AM
+TXN113,2024-01-13,Office,null,Paid,Manoj Kumar,Cash,,0,East-IN,13/01/2024 01:15 PM
+TXN114,14-01-2024,Grocery,60,Paid,Sneha Kapoor,null,,null,South-IN,14/01/2024 06:40 PM
+TXN115,2024-01-15,Services,2500,Pending,Rajesh Iyer,Bank Transfer,High Value,25%,West-IN,15/01/2024 02:00 PM
+TXN116,2024.01.16,Electronics,150.75,Paid,Kavita Devi,Credit Card,,10%,North-IN,16/01/2024 11:30 AM
+TXN117,17/01/2024,Grocery,85,Paid,Aravind Swami,Cash,,0,South-IN,17/01/2024 03:50 PM
+TXN118,2024-01-18,Office,120,Pending,Divya Bharathi,null,,5%,East-IN,18/01/2024 08:25 AM
+TXN119,2024-01-19,Services,300,Paid,Ganesh Gaitonde,Bank Transfer,,50%,West-IN,19/01/2024 05:55 PM
+TXN120,20-01-2024,Electronics,2100,Paid,Suresh Raina,Credit Card,,12%,South-IN,20/01/2024 11:15 AM
+TXN121,2024/01/21,Grocery,null,Pending,Lakshmi Priya,Cash,re-check,null,North-IN,21/01/2024 09:45 AM
+TXN120,20-01-2024,Electronics,2100,Paid,Suresh Raina,Credit Card,,12%,South-IN,20/01/2024 11:15 AM
+TXN122,2024-01-22,Office,45,Paid,Mohamed Ali,UPI,,0,West-IN,22/01/2024 01:20 PM
+TXN123,23.01.2024,Services,750,Paid,Saravanan P,Bank Transfer,,10%,East-IN,23/01/2024 04:50 PM
+TXN124,2024-01-24,Electronics,"""2,500""",Paid,Bala Chandran,Credit Card,bulk,15%,North-IN,24/01/2024 10:05 AM
+TXN125,01/25/2024,Grocery,90,Error,null,null,Check user,null,South-IN,25/01/2024 02:30 PM
+TXN126,2024-01-26,Services,320.5,Paid,Janani Iyer,UPI,,5%,West-IN,26/01/2024 06:15 PM
+TXN127,27-01-2024,null,110,Paid,Abhishek Das,Cash,,0,East-IN,27/01/2024 11:40 AM
+TXN128,2024.01.28,Office,900,Pending,Mridula Rao,Credit Card,,8%,North-IN,28/01/2024 08:55 AM
+TXN129,2024-01-29,Electronics,null,Paid,Harish Kalyan,Bank Transfer,,null,South-IN,29/01/2024 03:10 PM
+TXN130,30/01/2024,Grocery,55,Paid,Ishwarya S,Cash,,0,West-IN,30/01/2024 12:20 PM
+TXN131,2024-01-31,Services,1200,Paid,Prabhu Deva,UPI,,20%,East-IN,31/01/2024 05:45 PM
+TXN132,01/02/2024,Office,300,Pending,Gayathri Ram,null,,5%,North-IN,01/02/2024 09:30 AM
+TXN133,2024-02-02,Electronics,150,Paid,Siddharth M,Credit Card,,2%,South-IN,02/02/2024 11:50 AM
+TXN134,02-03-2024,Grocery,null,Error,Vivek Oberoi,Cash,,null,West-IN,03/02/2024 10:00 AM
+TXN135,2024.02.04,Services,4500,Paid,Nandhini K,Bank Transfer,VVIP,30%,East-IN,04/02/2024 02:15 PM
+TXN136,2024-02-05,Electronics,670,Paid,Kamal Haasan,Credit Card,,10%,North-IN,05/02/2024 04:40 PM
+TXN137,06/02/2024,Grocery ,25,Paid,Trisha Krish,Cash,   ,0,South-IN,06/02/2024 08:20 AM
+TXN138,2024-02-07,Office,890,Paid,Surya Sivakumar,UPI,,12%,West-IN,07/02/2024 12:35 PM
+TXN139,08-02-2024,null,120,Pending,Jyothika S,Credit Card,,null,East-IN,08/02/2024 01:50 PM
+TXN140,2024.02.09,Electronics,3000,Paid,Ajith Kumar,Bank Transfer,,15%,North-IN,09/02/2024 06:05 PM
+TXN141,2024-02-10,Grocery,null,Paid,Nayanthara V,Cash,,5%,South-IN,10/02/2024 10:10 AM
+TXN142,11/02/2024,Services,150,Error,Silambarasan,null,,null,West-IN,11/02/2024 03:25 PM
+TXN143,2024-02-12,Office,420,Paid,Dhanush K,UPI,,0,East-IN,12/02/2024 09:40 AM
+TXN144,13-02-2024,Electronics,750,Paid,Anirudh R,Credit Card,,10%,North-IN,13/02/2024 11:55 AM
+TXN145,2024.02.14,Grocery,30,Paid,Samantha R,Cash,,0,South-IN,14/02/2024 12:00 PM
+TXN146,2024-02-15,Services,2200,Pending,Keerthy Suresh,Bank Transfer,,25%,West-IN,15/02/2024 05:30 PM
+TXN147,16/02/2024,Office,500,Paid,Sivakarthikeyan,UPI,,10%,East-IN,16/02/2024 08:45 AM
+TXN148,2024-02-17,Electronics,950,Paid,Rashmika M,Credit Card,,15%,North-IN,17/02/2024 02:10 PM
+TXN149,18-02-2024,Grocery,40,Paid,Fahadh Faasil,Cash,,0,South-IN,18/02/2024 10:50 AM
+TXN150,2024.02.19,Services,1800,Paid,Nazriya Nazim,Bank Transfer,,20%,West-IN,19/02/2024 04:20 PM

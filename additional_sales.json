@@ -1,0 +1,17 @@
+[
+    {
+        "Region": "north",
+        "Sales": 420,
+        "Quantity": 3
+    },
+    {
+        "Region": "South",
+        "Sales": null,
+        "Quantity": 8
+    },
+    {
+        "Region": "East ",
+        "Sales": 2900,
+        "Quantity": 18
+    }
+]

@@ -1,0 +1,278 @@
+import pandas as pd 
+from scipy.stats import f_oneway 
+import seaborn as sns 
+import matplotlib.pyplot as plt  
+
+
+#1. Compare monthly sales of 3 different branches using ANOVA.
+#Create Sample Data 
+branchA = [200, 220, 250, 230, 240] 
+branchB = [210, 215, 225, 218, 220] 
+branchC = [250, 260, 270, 265, 255] 
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(branchA)
+print(branchB)
+print(branchC)
+
+# Perform One-way ANOVA 
+from scipy.stats import f_oneway 
+f_stat, p_value = f_oneway(branchA, branchB, branchC) 
+print("F-statistic:", f_stat)
+print     ("P-value:", p_value)
+
+# Visualize with Boxplot 
+import pandas as pd 
+import seaborn as sns 
+import matplotlib.pyplot as plt 
+df = pd.DataFrame({ 
+    'Sales': branchA + branchB + branchC, 
+    'Branch': ['A']*5 + ['B']*5 + ['C']*5 
+}) 
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(df)
+sns.boxplot(x='Branch', y='Sales', data=df) 
+plt.title("Monthly Sales by Branch") 
+plt.show() 
+
+
+#2.Compare exam scores of students taught using 3 different methods.
+# Sample Data: Scores of students in 3 teaching methods
+group1 = [85, 90, 78, 92, 88]  # Method A 
+group2 = [80, 82, 85, 87, 84]  # Method B 
+group3 = [90, 92, 88, 94, 91]  # Method C
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(group1)
+print(group2)
+print(group3)
+
+
+# One-way ANOVA
+f_stat, p_value = f_oneway(group1, group2, group3)
+print("\n" + "="*40)
+print("F-statistic:", f_stat) 
+print("="*40)
+print("\n" + "="*40)
+print("P-value:", p_value) 
+print("="*40)
+
+# Visualization
+# Combine data in a DataFrame for visualization
+data = {'Score':[85,90,78,92,88,80,82,85,87,84,90,92,88,94,91], 
+        'Method':['A']*5 + ['B']*5 + ['C']*5}
+df = pd.DataFrame(data) 
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(df)
+
+sns.boxplot(x='Method', y='Score', data=df) 
+plt.title("Scores by Teaching Method") 
+plt.show()
+
+
+#3.Analyze customer ratings for 3 different product categories. 
+from scipy.stats import f_oneway, shapiro, levene
+#  Sample data
+electronics = [4, 5, 3, 4, 5, 4, 3]
+clothing = [3, 4, 2, 3, 3, 4, 2]
+groceries = [5, 4, 5, 5, 4, 5, 4]
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(electronics)
+print(clothing)
+print(groceries)
+#  ANOVA
+f_stat, p_value = f_oneway(electronics, clothing, groceries)
+print("F-statistic:", f_stat)
+print("P-value:", p_value)
+#  Interpretation
+if p_value < 0.05:
+    print("Significant difference")
+else:
+    print("No significant difference")
+# DataFrame
+df = pd.DataFrame({
+    'Ratings': electronics + clothing + groceries,
+    'Category': ['Electronics']*7 + ['Clothing']*7 + ['Groceries']*7
+})  
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(df)
+# Boxplot
+sns.boxplot(x='Category', y='Ratings', data=df)
+plt.title("Customer Ratings Comparison")
+plt.show()
+
+# Normality
+print(shapiro(electronics))
+print(shapiro(clothing))
+print(shapiro(groceries))
+
+# Equal variance
+print(levene(electronics, clothing, groceries))
+
+# Mean
+means = df.groupby('Category')['Ratings'].mean()
+print(means)
+print("Highest mean:", means.idxmax())
+
+#  Save results
+result = pd.DataFrame({
+    'F-statistic': [f_stat],
+    'P-value': [p_value]
+})
+result.to_csv("ratings_anova.csv", index=False)
+print(result)
+
+#  Descriptive stats
+print(df.groupby('Category').describe())
+
+
+#4.Compare average delivery times of 3 shipping services. 
+#Sample Data
+service_A = [2, 3, 2, 4, 3, 2]
+service_B = [5, 6, 5, 7, 6, 5]
+service_C = [3, 4, 3, 4, 3, 4]
+
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(service_A)
+print(service_B)
+print(service_C)
+#  ANOVA
+f_stat, p_value = f_oneway(service_A,service_B,service_C)
+print("F-statistic:", f_stat)
+print("P-value:", p_value)
+#  Interpretation
+if p_value < 0.05:
+    print("Significant difference")
+else:
+    print("No significant difference")
+# DataFrame
+df = pd.DataFrame({
+    'Delivery_Time': service_A + service_B + service_C,
+    'Service_Provider': ['Service A']*len(service_A) + 
+                        ['Service B']*len(service_B) + 
+                        ['Service C']*len(service_C)
+}) 
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(df)
+
+#  Boxplot Visualization
+plt.figure(figsize=(8, 5))
+sns.boxplot(x='Service_Provider', y='Delivery_Time', data=df)
+plt.title("Comparison of Average Delivery Times")
+plt.xlabel("Shipping Services")
+plt.ylabel("Days to Deliver")
+plt.show()
+
+# Normality
+print(shapiro(service_A))
+print(shapiro(service_B))
+print(shapiro(service_C))
+
+# 12, 13. Assumption Checks
+#print("--- Assumptions ---")
+#print("Normality (Shapiro):", shapiro(service_A), shapiro(service_B), shapiro(service_C))
+#print("Equal Variance (Levene):", levene(service_A, service_B, service_C))
+
+# Equal variance
+print(levene(service_A, service_B, service_C))
+
+# Mean
+means = df.groupby('Service_Provider')['Delivery_Time'].mean()
+print(means)
+print("Highest mean:", means.idxmax())
+
+#  Save results
+result = pd.DataFrame({
+    'F-statistic': [f_stat],
+    'P-value': [p_value]
+})
+result.to_csv("ratings_anova.csv", index=False)
+print(result)
+
+#  Descriptive stats
+print(df.groupby( 'Service_Provider').describe())
+
+
+#5. Compare energy consumption across 3 different buildings
+#  Create sample data
+
+building1 = [120, 130, 125, 140, 135]
+building2 = [150, 160, 155, 165, 170]
+building3 = [110, 115, 120, 118, 112]
+
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(building1)
+print(building2)
+print(building3)
+
+#  Perform One-way ANOVA
+f_stat, p_value = f_oneway(building1, building2, building3)
+
+# Output results
+print("F-statistic:", f_stat)
+print("P-value:", p_value)
+
+#Interpretation
+if p_value < 0.05:
+    print("Significant difference between buildings")
+else:
+    print("No significant difference")
+
+# 8 & 9 Create DataFrame
+df = pd.DataFrame({
+    'Energy': building1 + building2 + building3,
+    'Building': ['Building1']*5 + ['Building2']*5 + ['Building3']*5
+})
+print("\n" + "="*40)
+print("Data")
+print("="*40)
+print(df)
+
+# Boxplot
+sns.boxplot(x='Building', y='Energy', data=df)
+plt.title("Energy Consumption Comparison")
+plt.xlabel("Buildings")
+plt.ylabel("Energy Usage")
+plt.show()
+
+# Normality check
+print("Normality Test:")
+print("B1:", shapiro(building1))
+print("B2:", shapiro(building2))
+print("B3:", shapiro(building3))
+
+# 13. Equal variance check
+print("Levene Test:", levene(building1, building2, building3))
+
+#  Mean comparison
+means = df.groupby('Building')['Energy'].mean()
+print("\nMean Energy:\n", means)
+print("Highest consumption:", means.idxmax())
+
+#  Save results
+result = pd.DataFrame({
+    'F-statistic': [f_stat],
+    'P-value': [p_value]
+})
+result.to_csv("energy_anova_results.csv", index=False)
+print(result)
+
+#  Descriptive statistics
+print("\nDescriptive Statistics:")
+print(df.groupby('Building').describe())

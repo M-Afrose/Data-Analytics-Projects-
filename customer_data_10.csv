@@ -1,0 +1,11 @@
+Customer_ID,Age,Gender,Income,Marketing_Exposure,Purchase_Amount,Product_Category
+1,25,M,50000,1,200,Electronics
+2,32,F,60000,0,150,Fashion
+3,28,M,45000,1,300,Electronics
+4,45,F,80000,1,500,Home Decor
+5,30,M,55000,0,250,Fashion
+6,22,F,42000,1,180,Electronics
+7,35,M,72000,0,400,Home Decor
+8,40,F,65000,1,350,Fashion
+9,29,M,48000,0,220,Electronics
+10,31,F,59000,1,280,Fashion

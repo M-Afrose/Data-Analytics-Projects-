@@ -1,0 +1,37 @@
+[
+    {
+        "Region":"North",
+        "Sales":1500,
+        "Quantity":12
+    },
+    {
+        "Region":"South",
+        "Sales":2300,
+        "Quantity":15
+    },
+    {
+        "Region":"East",
+        "Sales":850,
+        "Quantity":5
+    },
+    {
+        "Region":"West",
+        "Sales":3100,
+        "Quantity":22
+    },
+    {
+        "Region":"North",
+        "Sales":420,
+        "Quantity":3
+    },
+    {
+        "Region":"South",
+        "Sales":1845,
+        "Quantity":8
+    },
+    {
+        "Region":"East",
+        "Sales":2900,
+        "Quantity":18
+    }
+]
